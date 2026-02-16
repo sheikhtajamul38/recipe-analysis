@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# Generated artifacts
+data/processed/
+data/processed/*.pkl
+
+# Raw datasets
+*.json
+*.json.gz
